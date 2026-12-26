@@ -1,0 +1,17 @@
+﻿Bren e o Jardim Molhado
+
+Descompacte a pasta inteira e abra BrenEOJardimMolhado.exe.
+O jogo não é assinado: se o Windows mostrar um aviso, clique em "Mais informações" e em "Executar assim mesmo".
+
+                      TECLADO                     CONTROLE
+Andar                 A / D ou setas              Analógico esquerdo
+Pular                 Espaço                      Botão de baixo (A)
+Planar                Segurar Espaço na queda     Segurar A na queda
+Golpe                 J                           Botão da direita (B)
+Escadas               W / S ou setas              Analógico esquerdo
+Usar item             E                           Botão de cima (Y)
+Pausar                Esc                         Start
+
+O volume e o mudo ficam no menu e na pausa.
+
+Créditos no arquivo CREDITOS.txt.

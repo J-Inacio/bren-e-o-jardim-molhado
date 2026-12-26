@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 083a0793eed50ff48a294581cbc1e56f, type: 3}
+  m_Name: Fase3
+  m_EditorClassIdentifier: Game::LevelConfig
+  displayName: A casa no fim da rua
+  nextScene: Fim
+  music: {fileID: 0}
+  stalkerRate: 1.05
+  stalkerCatchUpRate: 1.25
+  stalkerStartGap: 2.5

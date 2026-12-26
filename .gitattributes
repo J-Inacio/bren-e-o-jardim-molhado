@@ -1,0 +1,15 @@
+* text=auto
+*.cs text diff=csharp
+*.anim text eol=lf linguist-language=yaml
+*.asset text eol=lf linguist-language=yaml
+*.controller text eol=lf linguist-language=yaml
+*.fontsettings text eol=lf linguist-language=yaml
+*.mat text eol=lf linguist-language=yaml
+*.meta text eol=lf linguist-language=yaml
+*.physicsMaterial2D text eol=lf linguist-language=yaml
+*.spriteatlasv2 text eol=lf linguist-language=yaml
+*.unity text eol=lf linguist-language=yaml
+*.png binary
+*.gif binary
+*.wav binary
+Packages/packages-lock.json linguist-generated
