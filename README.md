@@ -70,8 +70,8 @@ Quando as vidas acabam, aparece o resultado e o jogo recomeça da fase 1.
 
 ### Itens
 
-Vaga-lumes e biscoitos valem na hora. Os outros vão para os três potes no rodapé da tela e são usados com E, na ordem em
-que foram pegos.
+Quase todos os itens valem na hora em que são pegos. Só as bolinhas de gude ficam guardadas, nos três potes no rodapé da
+tela: aperte E para soltá-las no chão.
 
 | Item | Efeito |
 | --- | --- |
