@@ -2,8 +2,7 @@
 
 Jogo de plataforma 2D em pixel art, feito em Unity 6.3 LTS e C#.
 
-Bren, uma menina de capa de chuva amarela, só quer chegar em casa. No caminho há um quintal alagado, um pântano que
-observa quem passa e um vilão que sai do bueiro e **repete cada passo dela**.
+Bren, uma menina de capa de chuva, só quer chegar em casa. No caminho há algo que segue os passos dela.
 
 ![Bren fugindo do vilão no pântano](docs/gifs/perseguicao.gif)
 
