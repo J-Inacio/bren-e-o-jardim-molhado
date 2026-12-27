@@ -8,7 +8,9 @@ Bren, uma menina de capa de chuva, só quer chegar em casa. No caminho há algo 
 
 ## Baixar e jogar
 
-1. Baixe `BrenEOJardimMolhado-windows.zip` na página de [Releases](../../releases/latest).
+### [⬇ Baixar o jogo para Windows (.zip, 39 MB)](https://github.com/J-Inacio/bren-e-o-jardim-molhado/releases/latest/download/BrenEOJardimMolhado-windows.zip)
+
+1. Baixe o arquivo pelo link acima.
 2. Descompacte a pasta inteira.
 3. Abra `BrenEOJardimMolhado.exe`. Não é preciso instalar nada.
 
